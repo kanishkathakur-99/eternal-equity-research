@@ -14,28 +14,63 @@
 
 In **June 2025** I wrote a 39-page initiation on Eternal covering the economy, the industry, all four businesses, concall analysis, financial statement and DuPont analysis, working capital, capex, peers and a DCF. Eighteen months later I went back and **tested my own thesis** against what actually happened, using the FY26 annual report and the July and October 2026 earnings calls.
 
-## Scorecard: my 2025 calls vs what happened
+## The two questions I went back to test
 
-| 2025 view | Outcome (to Q2FY27) | Verdict |
+My 2025 report rested on two ideas about **Blinkit**, Eternal's 10-minute grocery delivery business:
+
+1. **The inventory bet.** Blinkit was switching from a *marketplace* (outside sellers own the goods; Blinkit earns a commission) to an *inventory model* (Blinkit buys the goods and resells them). I argued this would give Blinkit more control over pricing and stock, and so raise its margins.
+2. **The store bet.** Blinkit was opening "dark stores" (small closed warehouses that pack orders) very fast. I argued new stores would lose money at first but pay off as they matured.
+
+### Answer 1: Control, yes. Higher margins, yes, but mostly because of scale
+
+Blinkit now owns 90–95% of what it sells, and growth did not slow: order value was up 79% year on year in Jul–Sep 2026. Its margin went from **−1.3% to +0.9%** of order value in a year. The chart shows where that came from:
+
+![What lifted Blinkit's margin](images/bridge.png)
+
+Only **0.7 points** came from better gross margin, which is where the benefit of owning inventory shows up. **1.5 points** came from head-office, tech and marketing costs staying almost flat while sales grew 79%. Owning stock also brings a permanent cost: about 1.8% of order value is lost to spoilage, mostly fruit and vegetables. Cash tied up in stock was lower than I feared: 14 days of sales against the 18 I expected.
+
+To make the numbers concrete, here is where ₹100 of Blinkit orders went in the latest quarter:
+
+![Where Rs 100 went](images/hundred.png)
+
+### Answer 2: Old stores pay; new stores still drag, and cost 2.5x what I assumed
+
+- **Old stores work.** Cities open for more than 2–3 years earn above 5% margins, and more than 70% of Blinkit's sales now come from profitable areas.
+- **Stores are getting busier.** Sales per store per day rose from ₹7.3 lakh (my 2025 data) to about ₹9 lakh, even with ~50% more stores. Management targets ₹11 lakh.
+- **New stores hold the average down.** The store-level margin ("contribution") has been stuck at about 5.3% for four quarters. Management's explanation: "investment in new stores".
+- **They cost far more.** I assumed about ₹1 Cr per store. Stores are now bigger and cost about ₹2.5 Cr each including warehouses. FY26 capex was ₹1,751 Cr against my ₹1,120 Cr.
+- **Group profit fell because of it.** Depreciation and lease interest rose by about ₹970 Cr, so PAT fell from ₹527 Cr to ₹366 Cr even though EBITDA nearly doubled. In July 2026 the CFO said: *"Right now, of course, the EBIT margin is negative. There is no ROCE."*
+
+## Scorecard
+
+| What I said in 2025 | What happened (to Sep-2026) | Verdict |
 |---|---|---|
-| Blinkit's move to an inventory-led (1P) model would give it control and expand margins | Blinkit is now 90–95% 1P; adj. EBITDA went from −1.8% to +0.9% of NOV. But gross margin rose only 0.7pp: most gains came from operating leverage, and 1P added ~1.8% inventory losses and working capital | 🟡 Partly held |
-| Dark-store expansion would pay off as stores mature | Stores 1,544 → 2,751; Blinkit turned EBITDA-positive in Q3FY26; mature cities run above 5% adj. EBITDA. New stores keep contribution flat, and group ROCE is still nil | 🟢 Held at store level, not yet group |
-| FY26 capex ~₹1,120 Cr at ~₹1 Cr/store | ₹1,751 Cr; ~₹2.5 Cr per (larger) store | 🔴 Underestimated |
-| Hyperpure would shrink as Blinkit sellers moved in-house | ₹6,196 → ₹5,366 Cr | 🟢 Held |
-| Food delivery NOV growth back to 20%+ by FY27 | +21.5% YoY in Q2FY27 | 🟢 Held |
-| District: $3bn NOV / $150m adj. EBITDA in five years | Losses widened (₹292 Cr in FY26) | 🟡 Too early |
-| FY26E revenue ₹29,500 Cr, PAT ₹636 Cr | ₹54,364 Cr (inventory accounting), PAT ₹366 Cr | 🔴 Missed both |
+| Owning inventory gives Blinkit control and higher margins | Control: yes. Margins rose strongly, but two thirds of the gain came from scale, not from owning stock | 🟡 Right direction, wrong main driver |
+| Owning inventory will not slow growth | Order value +79% YoY; management expects faster growth next quarter | 🟢 Held |
+| The store build-out pays off as stores mature | Old stores and cities are profitable and getting busier; new stores still hold margins flat | 🟢 Held at store level |
+| Capex ~₹1 Cr per store, ₹1,120 Cr in FY26 | ~₹2.5 Cr per (larger) store; ₹1,751 Cr | 🔴 Under-estimated |
+| 2,000 stores by Dec-2025 | 2,027 | 🟢 On target |
+| Hyperpure (supplies to restaurants) will shrink | Revenue −13%, now slightly profitable | 🟢 Held |
+| Food delivery growth back to ~20% | ~21.5% in Jul–Sep 2026 | 🟢 Held |
+| District (dining-out and tickets) becomes a big profitable business | Revenue +32%, but losses rose from ₹30 Cr to ₹292 Cr | 🟡 Too early |
+| FY26 revenue ₹29,500 Cr, PAT ₹636 Cr | Revenue ₹54,364 Cr (the inventory model books the full value of goods sold, not just commission); PAT ₹366 Cr | 🔴 Missed both |
 
-**Big picture:** the *direction* was right (quick commerce became the growth and profit engine), but I under-called the *cost and pace*: a faster, costlier store build-out and a change in what "revenue" means.
+**In one line:** I was right about where Eternal was heading. Quick commerce became the growth engine and turned profitable. I was wrong about how much it would cost to get there and about which lever would do most of the work.
+
+The full 8-page review explains every term (page 2 is a glossary and a primer on how Eternal makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
 
 ![Thesis review, page 1](images/review-1.png)
 
 <details>
 <summary>All thesis review pages</summary>
 
-![Page 2: Inventory-led model](images/review-2.png)
-![Page 3: Store expansion and capex](images/review-3.png)
-![Page 4: Forecasts vs actuals, valuation, what to watch](images/review-4.png)
+![Page 2: Glossary and how Eternal makes money](images/review-2.png)
+![Page 3: Thesis 1, the inventory model](images/review-3.png)
+![Page 4: Thesis 1, margins and verdict](images/review-4.png)
+![Page 5: Thesis 2, store expansion](images/review-5.png)
+![Page 6: Thesis 2, store costs and verdict](images/review-6.png)
+![Page 7: Other calls, forecasts vs actuals, valuation](images/review-7.png)
+![Page 8: What I got right and wrong, what to watch](images/review-8.png)
 
 </details>
 
@@ -50,7 +85,7 @@ In **June 2025** I wrote a 39-page initiation on Eternal covering the economy, t
 | File | What it is |
 |---|---|
 | [`report/Eternal_Equity_Research_Report_Jun2025.pdf`](report/Eternal_Equity_Research_Report_Jun2025.pdf) | Original 39-page initiation report (June 2025) |
-| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 4-page thesis review (December 2026) |
+| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 8-page thesis review (December 2026) |
 
 **Sources for the review:** Eternal FY26 Annual Report; Q1FY27 (22-Jul-2026) and Q2FY27 (21-Oct-2026) earnings call transcripts; Q4FY26 shareholders' letter; Blinkit quarterly metrics compiled by MediaNama and darkstoretracker.com from shareholders' letters.
 

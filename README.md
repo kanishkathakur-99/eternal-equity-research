@@ -58,6 +58,35 @@ The migration itself is clear:
 
 **Refined thesis:** food delivery is Eternal's mature profit base, growing about 20% with margins capped by choice and competition. Quick commerce is where the growth, the reinvestment and the remaining margin upside sit, so the next leg of value depends mainly on Blinkit.
 
+## How quick commerce makes money
+
+An inventory-led quick commerce company buys goods from brands and distributors, keeps them in dark stores close to customers, and delivers in minutes. It earns money in three ways:
+
+1. **Markup:** it buys goods in bulk and sells them for more. This is the largest source of income.
+2. **Advertising:** brands pay to appear at the top of the app. It costs little to provide, so most of it is profit.
+3. **Customer fees:** delivery, handling and small-order charges.
+
+| One ₹500 order (**illustrative numbers, not Blinkit's; excludes GST**) | ₹ |
+|---|---:|
+| Customer pays for the goods | 500 |
+| Cost of those goods | (380) |
+| **Markup** | **120** |
+| Ads and customer fees | +35 |
+| Wastage (expired, damaged, stolen stock) | (10) |
+| Rider | (45) |
+| Store rent, staff and packing | (60) |
+| Head office and technology | (25) |
+| **Profit** | **15 (3%)** |
+
+**What decides profit or loss**
+- **Order size.** A rider costs about the same for a ₹200 order as a ₹500 one. At ₹200 the markup is only about ₹48, which barely covers the rider.
+- **Orders per store.** Rent and staff are fixed, so a quiet store loses money and a busy one can profit.
+- **Product mix.** Beauty, electronics accessories and home goods carry more markup than milk or vegetables; fresh produce causes most wastage.
+
+**Why a thin margin can still give a good return (my estimate, per store):** about ₹3.6 Cr is invested (₹2.5 Cr set-up plus ~₹1.1 Cr of stock, about 12 days of order value). The store does about ₹33 Cr of order value a year (₹9 lakh a day, including GST). At management's long-term target of a 4% EBIT margin, that is about ₹1.3 Cr a year, roughly a 36% pre-tax return. The store turns its invested money over about 9 times a year on order value. But the 4% is a target: Blinkit's EBIT margin was still negative in July 2026.
+
+**My view:** quick commerce has proven the demand. Customers have shifted from kirana stores because it is convenient, and that shift is the value migration. It has not yet proven the profits. The model only works with big baskets and busy stores, and until Blinkit's margin moves well above 1% of order value, the valuation rests on management's targets more than on results.
+
 ## Scorecard
 
 | What I said in 2025 | What happened (to Sep-2026) | Verdict |
@@ -74,21 +103,22 @@ The migration itself is clear:
 
 **In one line:** I was right about where Eternal was heading. Quick commerce became the growth engine and has just crossed break-even, though its margin is still under 1%. I was wrong about how much it would cost to get there and about which lever would do most of the work.
 
-The full 9-page review explains every term (page 2 is a glossary and a primer on how Eternal makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
+The full 10-page review explains every term (page 2 is a glossary and a primer on Eternal's businesses; page 3 explains how quick commerce makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
 
-![Thesis review, page 1](images/review-1.png)
+![Thesis review, page 1](images/review-01.png)
 
 <details>
 <summary>All thesis review pages</summary>
 
-![Page 2: Glossary and how Eternal makes money](images/review-2.png)
-![Page 3: Thesis 1, the inventory model](images/review-3.png)
-![Page 4: Thesis 1, margins and verdict](images/review-4.png)
-![Page 5: Thesis 2, store expansion](images/review-5.png)
-![Page 6: Thesis 2, store costs and verdict](images/review-6.png)
-![Page 7: Thesis 3, value migration to quick commerce](images/review-7.png)
-![Page 8: Other calls, forecasts vs actuals, valuation](images/review-8.png)
-![Page 9: What I got right and wrong, what to watch](images/review-9.png)
+![Page 2: Glossary and how Eternal makes money](images/review-02.png)
+![Page 3: How quick commerce makes money](images/review-03.png)
+![Page 4: Thesis 1, the inventory model](images/review-04.png)
+![Page 5: Thesis 1, margins and verdict](images/review-05.png)
+![Page 6: Thesis 2, store expansion](images/review-06.png)
+![Page 7: Thesis 2, store costs and verdict](images/review-07.png)
+![Page 8: Thesis 3, value migration to quick commerce](images/review-08.png)
+![Page 9: Other calls, forecasts vs actuals, valuation](images/review-09.png)
+![Page 10: What I got right and wrong, what to watch](images/review-10.png)
 
 </details>
 
@@ -103,7 +133,7 @@ The full 9-page review explains every term (page 2 is a glossary and a primer on
 | File | What it is |
 |---|---|
 | [`report/Eternal_Equity_Research_Report_Jun2025.pdf`](report/Eternal_Equity_Research_Report_Jun2025.pdf) | Original 39-page initiation report (June 2025) |
-| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 9-page thesis review (December 2026) |
+| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 10-page thesis review (December 2026) |
 
 **Sources for the review:** Eternal FY26 Annual Report; Q1FY27 (22-Jul-2026) and Q2FY27 (21-Oct-2026) earnings call transcripts; Q4FY26 shareholders' letter; Blinkit quarterly metrics compiled by MediaNama and darkstoretracker.com from shareholders' letters.
 

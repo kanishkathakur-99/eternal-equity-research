@@ -16,10 +16,11 @@ In **June 2025** I wrote a 39-page initiation on Eternal covering the economy, t
 
 ## The two questions I went back to test
 
-My 2025 report rested on two ideas about **Blinkit**, Eternal's 10-minute grocery delivery business:
+My 2025 report rested on three ideas, mostly about **Blinkit**, Eternal's 10-minute grocery delivery business:
 
 1. **The inventory bet.** Blinkit was switching from a *marketplace* (outside sellers own the goods; Blinkit earns a commission) to an *inventory model* (Blinkit buys the goods and resells them). I argued this would give Blinkit more control over pricing and stock, and so raise its margins.
 2. **The store bet.** Blinkit was opening "dark stores" (small closed warehouses that pack orders) very fast. I argued new stores would lose money at first but pay off as they matured.
+3. **The value-migration bet.** Food delivery (Zomato) had slowed and was maturing, so Eternal's future value would come mainly from quick commerce.
 
 ### Answer 1: Control, yes. Higher margins, yes, but mostly because of scale
 
@@ -41,6 +42,20 @@ To make the numbers concrete, here is where ₹100 of Blinkit orders went in the
 - **They cost far more.** I assumed about ₹1 Cr per store. Stores are now bigger and cost about ₹2.5 Cr each including warehouses. FY26 capex was ₹1,751 Cr against my ₹1,120 Cr.
 - **Group profit fell because of it.** Depreciation and lease interest rose by about ₹970 Cr, so PAT fell from ₹527 Cr to ₹366 Cr even though EBITDA nearly doubled. In July 2026 the CFO said: *"Right now, of course, the EBIT margin is negative. There is no ROCE."*
 
+### Answer 3: Value is migrating to quick commerce, but food delivery is not stagnant
+
+![Food delivery vs Blinkit](images/migration.png)
+
+In 2025 food-delivery growth had fallen from 27% to 13%. It has since recovered to about **21.5%**, and food delivery still earns **₹627 Cr** of adjusted EBITDA a quarter, more than three times Blinkit's ₹184 Cr. So "stagnant" is too strong. What has stalled is its margin, and that is a choice: management will keep it "flattish" for one to two years and reinvest the rest in growth, partly to fend off new entrants.
+
+The migration itself is clear:
+
+- Blinkit's order value (₹20,940 Cr) is now **about 1.8x** food delivery's (₹11,445 Cr).
+- **About 82%** of the two businesses' combined order-value growth over the past year came from Blinkit.
+- Nearly all the margin upside is in Blinkit. At its ~6% target on today's order value, Blinkit would earn about ₹1,250 Cr a quarter, twice what food delivery earns now.
+
+**Refined thesis:** food delivery is Eternal's mature profit base, growing about 20% with margins capped by choice and competition. Quick commerce is where the growth, the reinvestment and the remaining margin upside sit, so the next leg of value depends mainly on Blinkit.
+
 ## Scorecard
 
 | What I said in 2025 | What happened (to Sep-2026) | Verdict |
@@ -51,13 +66,13 @@ To make the numbers concrete, here is where ₹100 of Blinkit orders went in the
 | Capex ~₹1 Cr per store, ₹1,120 Cr in FY26 | ~₹2.5 Cr per (larger) store; ₹1,751 Cr | 🔴 Under-estimated |
 | 2,000 stores by Dec-2025 | 2,027 | 🟢 On target |
 | Hyperpure (supplies to restaurants) will shrink | Revenue −13%, now slightly profitable | 🟢 Held |
-| Food delivery growth back to ~20% | ~21.5% in Jul–Sep 2026 | 🟢 Held |
+| Food delivery has matured; future value will come from quick commerce | Food delivery grows ~21.5% and still earns 3x Blinkit's profit, but ~82% of new order value comes from Blinkit and food-delivery margins stay flat by choice | 🟢 Held, refined |
 | District (dining-out and tickets) becomes a big profitable business | Revenue +32%, but losses rose from ₹30 Cr to ₹292 Cr | 🟡 Too early |
 | FY26 revenue ₹29,500 Cr, PAT ₹636 Cr | Revenue ₹54,364 Cr (the inventory model books the full value of goods sold, not just commission); PAT ₹366 Cr | 🔴 Missed both |
 
 **In one line:** I was right about where Eternal was heading. Quick commerce became the growth engine and turned profitable. I was wrong about how much it would cost to get there and about which lever would do most of the work.
 
-The full 8-page review explains every term (page 2 is a glossary and a primer on how Eternal makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
+The full 9-page review explains every term (page 2 is a glossary and a primer on how Eternal makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
 
 ![Thesis review, page 1](images/review-1.png)
 
@@ -69,8 +84,9 @@ The full 8-page review explains every term (page 2 is a glossary and a primer on
 ![Page 4: Thesis 1, margins and verdict](images/review-4.png)
 ![Page 5: Thesis 2, store expansion](images/review-5.png)
 ![Page 6: Thesis 2, store costs and verdict](images/review-6.png)
-![Page 7: Other calls, forecasts vs actuals, valuation](images/review-7.png)
-![Page 8: What I got right and wrong, what to watch](images/review-8.png)
+![Page 7: Thesis 3, value migration to quick commerce](images/review-7.png)
+![Page 8: Other calls, forecasts vs actuals, valuation](images/review-8.png)
+![Page 9: What I got right and wrong, what to watch](images/review-9.png)
 
 </details>
 
@@ -85,7 +101,7 @@ The full 8-page review explains every term (page 2 is a glossary and a primer on
 | File | What it is |
 |---|---|
 | [`report/Eternal_Equity_Research_Report_Jun2025.pdf`](report/Eternal_Equity_Research_Report_Jun2025.pdf) | Original 39-page initiation report (June 2025) |
-| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 8-page thesis review (December 2026) |
+| [`report/Eternal_Thesis_Review_Dec2026.pdf`](report/Eternal_Thesis_Review_Dec2026.pdf) | 9-page thesis review (December 2026) |
 
 **Sources for the review:** Eternal FY26 Annual Report; Q1FY27 (22-Jul-2026) and Q2FY27 (21-Oct-2026) earnings call transcripts; Q4FY26 shareholders' letter; Blinkit quarterly metrics compiled by MediaNama and darkstoretracker.com from shareholders' letters.
 

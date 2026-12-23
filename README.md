@@ -22,13 +22,13 @@ My 2025 report rested on three ideas, mostly about **Blinkit**, Eternal's 10-min
 2. **The store bet.** Blinkit was opening "dark stores" (small closed warehouses that pack orders) very fast. I argued new stores would lose money at first but pay off as they matured.
 3. **The value-migration bet.** Food delivery (Zomato) had slowed and was maturing, so Eternal's future value would come mainly from quick commerce.
 
-### Answer 1: Control, yes. Higher margins, yes, but mostly because of scale
+### Answer 1: Control, yes. But margins are still thin, and most of the improvement came from scale, not from owning inventory
 
-Blinkit now owns 90–95% of what it sells, and growth did not slow: order value was up 79% year on year in Jul–Sep 2026. Its margin went from **−1.3% to +0.9%** of order value in a year. The chart shows where that came from:
+Blinkit now owns 90–95% of what it sells, and growth did not slow: order value was up 79% year on year in Jul–Sep 2026. Its adjusted EBITDA margin went from **−1.3% to +0.9%** of order value in a year. That is an improvement, but 0.9% is barely above break-even: Blinkit keeps about 90 paise of every ₹100 of orders, and after depreciation it still loses money (in July 2026 the CFO said "the EBIT margin is negative"). The chart shows where the improvement came from:
 
 ![What lifted Blinkit's margin](images/bridge.png)
 
-Only **0.7 points** came from better gross margin, which is where the benefit of owning inventory shows up. **1.5 points** came from head-office, tech and marketing costs staying almost flat while sales grew 79%. Owning stock also brings a permanent cost: about 1.8% of order value is lost to spoilage, mostly fruit and vegetables. Cash tied up in stock was lower than I feared: 14 days of sales against the 18 I expected.
+Only **0.7 points** came from better gross margin, which is where the benefit of owning inventory shows up. **1.5 points** came from head-office, tech and marketing costs staying almost flat while sales grew 79%. Owning stock also brings a permanent cost: about 1.8% of order value is lost to spoilage, mostly fruit and vegetables. Cash tied up in stock was lower than I feared: 14 days of sales against the 18 I expected. Management targets about 6% in the long run, so the margin case for owning inventory is still a promise, not a result.
 
 To make the numbers concrete, here is where ₹100 of Blinkit orders went in the latest quarter:
 
@@ -60,7 +60,7 @@ The migration itself is clear:
 
 | What I said in 2025 | What happened (to Sep-2026) | Verdict |
 |---|---|---|
-| Owning inventory gives Blinkit control and higher margins | Control: yes. Margins rose strongly, but two thirds of the gain came from scale, not from owning stock | 🟡 Right direction, wrong main driver |
+| Owning inventory gives Blinkit control and higher margins | Control: yes. Margins improved only to 0.9% of order value, barely break-even, and two thirds of the gain came from scale, not from owning stock | 🟡 Partly held: control yes, margins still thin |
 | Owning inventory will not slow growth | Order value +79% YoY; management expects faster growth next quarter | 🟢 Held |
 | The store build-out pays off as stores mature | Old stores and cities are profitable and getting busier; new stores still hold margins flat | 🟢 Held at store level |
 | Capex ~₹1 Cr per store, ₹1,120 Cr in FY26 | ~₹2.5 Cr per (larger) store; ₹1,751 Cr | 🔴 Under-estimated |
@@ -70,7 +70,7 @@ The migration itself is clear:
 | District (dining-out and tickets) becomes a big profitable business | Revenue +32%, but losses rose from ₹30 Cr to ₹292 Cr | 🟡 Too early |
 | FY26 revenue ₹29,500 Cr, PAT ₹636 Cr | Revenue ₹54,364 Cr (the inventory model books the full value of goods sold, not just commission); PAT ₹366 Cr | 🔴 Missed both |
 
-**In one line:** I was right about where Eternal was heading. Quick commerce became the growth engine and turned profitable. I was wrong about how much it would cost to get there and about which lever would do most of the work.
+**In one line:** I was right about where Eternal was heading. Quick commerce became the growth engine and has just crossed break-even, though its margin is still under 1%. I was wrong about how much it would cost to get there and about which lever would do most of the work.
 
 The full 9-page review explains every term (page 2 is a glossary and a primer on how Eternal makes money), sets each claim from my report against the annual report and both earnings calls, and ends with what to watch next.
 

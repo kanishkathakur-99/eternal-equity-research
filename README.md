@@ -34,6 +34,8 @@ To make the numbers concrete, here is where ₹100 of Blinkit orders went in the
 
 ![Where Rs 100 went](images/hundred.png)
 
+**What the terms mean here.** *NOV (net order value)* is what customers paid after discounts, including GST and delivery, packaging and other fees, excluding tips. *Gross profit* is Blinkit's revenue (which excludes GST and includes ad income and fees) minus the *cost of goods sold*: what it paid suppliers for the goods it owns, plus inventory losses from expiry, damage and theft, which run at about 1.8% of NOV. So the ₹72.50 grey bar is not just the cost of goods. It is everything between ₹100 of order value and ₹27.50 of gross profit: GST, the goods themselves, the sellers' share on the 5–10% of items still sold through the marketplace, less ad income. *Contribution* is what remains after store, rider and packing costs; *adjusted EBITDA* is what remains after central costs.
+
 ### Answer 2: Old stores pay; new stores still drag, and cost 2.5x what I assumed
 
 - **Old stores work.** Cities open for more than 2–3 years earn above 5% margins, and more than 70% of Blinkit's sales now come from profitable areas.
